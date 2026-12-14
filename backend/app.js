@@ -17,6 +17,4 @@ const PORT = process.env.PORT || 3000;
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server berjalan pada port ${PORT}`);
 });
-```[cite: 33]
 
-Setelah menyimpan perubahan pada file tersebut, kamu bisa langsung melanjutkan ke langkah `git status`, `git add .`, `git commit`, dan `git push` sesuai modul[cite: 10, 11].
